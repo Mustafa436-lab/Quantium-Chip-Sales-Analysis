@@ -24,4 +24,4 @@ This project focuses on analysing chip sales transaction data and customer purch
 To understand customer purchasing behaviour and identify key factors influencing chip sales.
 
 ## Files
-- `Task 1.ipynb` – Jupyter Notebook containing the analysis.
+- `Aanalysis Project.ipynb` – Jupyter Notebook containing the analysis.
